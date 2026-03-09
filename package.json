@@ -1,0 +1,22 @@
+{
+  "name": "ludo-multiplayer-ultimate",
+  "version": "1.0.0",
+  "description": "A real-time multiplayer Ludo game using Express and Socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ludo",
+    "multiplayer",
+    "socket.io",
+    "game"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.0",
+    "socket.io": "^4.7.0"
+  }
+}
